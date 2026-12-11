@@ -169,8 +169,9 @@ def vague(numero):
 #   formes : "enveloppe" "ver" "virus" "cadenas" "bombe"
 #
 # Une défense : elle apparaît en bas de l'écran, sur la touche suivante (4, 5, 6)
-#   creer_defense("identifiant", nom="...", prix=..., degats=..., portee=..., cadence=...,
-#                 ralentissement=..., couleur="...", forme="...")
+creer_defense("ids", nom="Sonde IDS",
+                prix=70, degats=10, portee=150, cadence=2,
+                couleur="blanc", forme="antenne")
 #   formes : "bouclier" "viseur" "pot" "sablier" "antenne" "tourelle"
 #   ralentissement est facultatif (0 = ne ralentit pas)
 #
